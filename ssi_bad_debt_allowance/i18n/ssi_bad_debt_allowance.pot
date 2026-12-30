@@ -471,6 +471,13 @@ msgid "Font awesome icon e.g. fa-tasks"
 msgstr ""
 
 #. module: ssi_bad_debt_allowance
+#: model:ir.model.fields,help:ssi_bad_debt_allowance.field_bad_debt_allowance__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_bad_debt_allowance
 #: model:ir.model.fields,field_description:ssi_bad_debt_allowance.field_bad_debt_allowance__id
 #: model:ir.model.fields,field_description:ssi_bad_debt_allowance.field_bad_debt_allowance_detail__id
 #: model:ir.model.fields,field_description:ssi_bad_debt_allowance.field_bad_debt_allowance_type__id
@@ -702,6 +709,16 @@ msgid "Partner"
 msgstr ""
 
 #. module: ssi_bad_debt_allowance
+#: model:ir.model.fields,help:ssi_bad_debt_allowance.field_bad_debt_allowance__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+
+#. module: ssi_bad_debt_allowance
 #: model:ir.model.fields,field_description:ssi_bad_debt_allowance.field_bad_debt_allowance_type_percentage__percentage
 msgid "Percentage"
 msgstr ""
@@ -919,4 +936,14 @@ msgstr ""
 #. module: ssi_bad_debt_allowance
 #: model:bad_debt_allowance_type,name:ssi_bad_debt_allowance.demo_allowance_type_min_max
 msgid "With Min Max - (test)"
+msgstr ""
+
+#. module: ssi_bad_debt_allowance
+#: model:ir.model.fields,help:ssi_bad_debt_allowance.field_bad_debt_allowance__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
